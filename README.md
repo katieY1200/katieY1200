@@ -52,7 +52,6 @@ currently = "실제 환경에서 동작하는 AI 만드는 중 🔬"
 
 ## 📫 Contact
 
-[![Notion](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white)](https://guiltless-bosworth-df2.notion.site/Seoyeon-Park-Vision-AI-Engineer-ef0dbc65458247659a55dc83bb3d37aa?pvs=73)
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@kerocha_/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.yeon1200x@gmail.com)
 
